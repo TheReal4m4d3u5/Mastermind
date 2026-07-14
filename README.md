@@ -109,10 +109,37 @@ The KeyPeg class represents a feedback peg, such as black or white, used to show
 ## Use Cases
 
 
+![alt text](<image copy.png>)
+
+![alt text](<image copy 2.png>)
+
+![alt text](<image copy 3.png>)
+
+![alt text](<image copy 4.png>)
+
+![alt text](<image copy 5.png>)
+
+![alt text](<image copy 6.png>)
+
+![alt text](<image copy 7.png>)
+
+![alt text](<image copy 8.png>)
+
+![alt text](<image copy 9.png>)
+
+![alt text](<image copy 10.png>)
+
+![alt text](<image copy 11.png>)
+
+![alt text](<image copy 12.png>)
+
+![alt text](<image copy 13.png>)
+
+![alt text](<image copy 14.png>)
 
 
 
-![alt text](image-4.png)
+
 
 
 Primary Use Cases and Gameplay Interactions
