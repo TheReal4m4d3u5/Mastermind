@@ -13,15 +13,12 @@ The design follows the principle of high cohesion by assigning each class a sing
 
 By modeling the game through interacting objects rather than procedural logic, the final design closely reflects the real-world rules and structure of Mastermind. This results in a system that is easier to extend, modify, and reason about while demonstrating core object-oriented concepts such as encapsulation, inheritance, composition, aggregation, and association.
 
-## Design Process
-I used an object-oriented design approach by first understanding the Mastermind problem domain before writing code. I identified the main concepts in the game, such as Game, Board, Player, SecretCode, Guess, Round, and Feedback, and then modeled those concepts as Java classes.
 
-The development process started with noun analysis and domain modeling. After identifying the core entities, I defined how they relate to each other using “is-a” and “has-a” relationships. For example, Codemaker and Codebreaker are specialized types of Player, while a Game has a Board, a SecretCode, and multiple Round objects.
+## Problem 
 
-Each class was designed with one main responsibility. The Game class manages the flow of play, the Board stores guesses and feedback, the SecretCode stores the hidden code, the Guess represents a player’s attempt, and the Feedback class evaluates the guess. This keeps the design organized, easier to understand, and easier to maintain.
+The client needs a more consistent and reliable way to help students practice identifying basic chords. Their current materials, such as worksheets, flash cards, and whiteboard examples, are useful but difficult to update and not always available when students practice independently. The proposed Chord Finder system will let users enter three notes and receive possible chord names based on maintained chord formulas. It will also allow administrators to manage those chord formulas so the system can be updated as the client’s needs grow.
 
-Overall, the project moved from problem-domain analysis, to UML/domain modeling, to Java implementation. The goal was to make the code reflect the object-oriented model clearly while demonstrating encapsulation, inheritance, composition, aggregation, and association.
-  
+
 ## Table of Contents 
   
 - [Mastermind](#mastermind)
@@ -112,7 +109,7 @@ The KeyPeg class represents a feedback peg, such as black or white, used to show
 
 
 
-![alt text](image-4.png)
+
 
 
 Primary Use Cases and Gameplay Interactions
